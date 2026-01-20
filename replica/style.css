@@ -1,0 +1,66 @@
+body {
+    font-family: serif;
+    background-color: #e33c08; /* Fundo cinza claro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.card-login {
+    background-color: #f77014;
+    border-radius: 70px;
+    box-shadow: 0 4px 12px rgba(237, 235, 238, 0.1);
+    padding: 40px;
+    text-align: center;
+    max-width: 350px;
+}
+
+.card-login h1 {
+    color: #fff;
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.card-login p {
+    color: #000;
+    margin-bottom: 30px;
+}
+
+.botao-acao {
+    display: block; /* Ocupa a largura total */
+    width: 100%;
+    padding: 12px 20px;
+    margin-bottom: 20px; /* Espaçamento entre botões */
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Estilo para o botão de login principal (usando ID) */
+#botao-login-principal {
+    background-color: #8f9924; /* Azul primário */
+    color: #001f36;
+    font-weight: bold;
+    /* Exemplo de Box Model */
+    margin-top: 20px; /* Margem superior para separar do parágrafo */
+    /* padding já definido em .botao-acao */
+}
+
+#botao-login-principal:hover {
+    background-color: #849112;
+}
+
+/* Estilo para o botão secundário (usando classe) */
+.botao-secundario {
+    background-color: #8f9924; /* Cinza claro */
+    color: #001f36;
+    font-weight: bold;
+}
+
+.botao-secundario:hover {
+    background-color: #849112;
+}
